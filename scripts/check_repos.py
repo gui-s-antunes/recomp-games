@@ -16,6 +16,11 @@ def check(repo):
         try:
             run("init", "-q")
             r = run("fetch", "-q", "--depth=1", "--filter=blob:none", url, "HEAD")
+            if r.returncode != 0 and "sha256" in (r.stderr or ""):
+                # repositórios com hashes SHA-256 exigem um repositório local no mesmo formato
+                subprocess.run(["rm", "-rf", f"{d}/.git"])
+                run("init", "-q", "--object-format=sha256")
+                r = run("fetch", "-q", "--depth=1", "--filter=blob:none", url, "HEAD")
             if r.returncode != 0:
                 return {"repo": repo, "ok": False, "last_commit": None}
             out = run("log", "-1", "--format=%cs %H", "FETCH_HEAD").stdout.split()

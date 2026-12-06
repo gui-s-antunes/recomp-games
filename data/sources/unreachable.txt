@@ -14,8 +14,6 @@ https://github.com/ianfrombailey/joyfulbattles
 https://github.com/hqpham98/Recompia
 https://github.com/sonicdcer/sf64-dc
 https://github.com/clubhouse-bay/genzh
-https://github.com/i4of/rev
-https://github.com/Sudo-Ivan/spy-vs-spy-recomp
 https://github.com/JayElDragon/Pokemon-Legends-Arceus
 https://github.com/LimitedStopSoftware/Creatures-2-Decompilation
 https://github.com/primedecomp/echoes
