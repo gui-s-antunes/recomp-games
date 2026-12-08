@@ -16,6 +16,8 @@ https://github.com/sonicdcer/sf64-dc
 https://github.com/clubhouse-bay/genzh
 https://github.com/JayElDragon/Pokemon-Legends-Arceus
 https://github.com/LimitedStopSoftware/Creatures-2-Decompilation
+https://github.com/halcaponey/Motorstorm-PacificRift-Recompilation
+https://github.com/Rinto02/rottr-android-old
 https://github.com/primedecomp/echoes
 https://github.com/ieee802dot11ac/rb3ds
 https://github.com/3DWCommunity/3dcomp
