@@ -2,8 +2,6 @@ https://github.com/flashfire199/Armored-core-ReAnswered
 https://github.com/gcsmith/Pilotwings64Recomp
 https://github.com/gp-alex/OpenKKND
 https://github.com/REVana360/vana360
-https://github.com/MaxDeadBear/KameoRePowered
-https://github.com/Raidenthequick/megaman5-disassembly
 https://github.com/canersaka/Yakuza-Dead-Souls-EX
 https://github.com/laqieer/fireemblem8j
 https://github.com/alxblueflame/smgstarlight
@@ -13,7 +11,6 @@ https://github.com/kem0x/RepsiMan
 https://github.com/dj05-cmd/Re4-Android-Recomp
 https://github.com/gleison007/Recompiled-GoofTroop
 https://github.com/ianfrombailey/joyfulbattles
-https://github.com/zenit2893-cmyk/Call-of-Duty-3-PC-Editon
 https://github.com/hqpham98/Recompia
 https://github.com/sonicdcer/sf64-dc
 https://github.com/clubhouse-bay/genzh
