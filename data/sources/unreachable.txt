@@ -11,6 +11,7 @@ https://github.com/kem0x/RepsiMan
 https://github.com/dj05-cmd/Re4-Android-Recomp
 https://github.com/gleison007/Recompiled-GoofTroop
 https://github.com/ianfrombailey/joyfulbattles
+https://github.com/nautilusbits/skynet-godot
 https://github.com/hqpham98/Recompia
 https://github.com/sonicdcer/sf64-dc
 https://github.com/clubhouse-bay/genzh
