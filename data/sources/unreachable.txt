@@ -13,16 +13,13 @@ https://github.com/gleison007/Recompiled-GoofTroop
 https://github.com/ianfrombailey/joyfulbattles
 https://github.com/nautilusbits/skynet-godot
 https://github.com/hqpham98/Recompia
-https://github.com/mamcjr/TOTKDroid
 https://github.com/sonicdcer/sf64-dc
 https://github.com/clubhouse-bay/genzh
-https://github.com/zap0xfce2/Kula-World-Rerolled
 https://github.com/retrogameworld/ForgottenSandsRecomp-Android
 https://github.com/JayElDragon/Pokemon-Legends-Arceus
 https://github.com/LimitedStopSoftware/Creatures-2-Decompilation
 https://github.com/halcaponey/Motorstorm-PacificRift-Recompilation
 https://github.com/Rinto02/rottr-android-old
-https://github.com/GC-Guy-Recomp/GC2PC
 https://github.com/primedecomp/echoes
 https://github.com/ieee802dot11ac/rb3ds
 https://github.com/3DWCommunity/3dcomp
