@@ -21,6 +21,7 @@ https://github.com/JayElDragon/Pokemon-Legends-Arceus
 https://github.com/LimitedStopSoftware/Creatures-2-Decompilation
 https://github.com/halcaponey/Motorstorm-PacificRift-Recompilation
 https://github.com/Rinto02/rottr-android-old
+https://github.com/Norther85/Commandos-BEL-recompile-win11-mac
 https://github.com/primedecomp/echoes
 https://github.com/ieee802dot11ac/rb3ds
 https://github.com/3DWCommunity/3dcomp
